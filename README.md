@@ -4,8 +4,8 @@
 A web-based application that helps users track expenses and income, manage categories, and visualize financial data.
 
 ## Technologies
-- Frontend: HTML, CSS, JavaScript
-- Backend: NestJS
+- Frontend: React
+- Backend: NodeJS
 - Database: PostgreSQL
 - Project Management: Jira (Kanban)
 
